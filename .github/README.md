@@ -231,6 +231,15 @@ Searches DeFiLlama's protocol index and returns candidate matches with their slu
 Parameters:
 - query: Search query: protocol name, ticker, or slug
 
+### aave-usdc-reserve
+
+Compare Aave V3 native USDC supply APY, available liquidity and total supply at an observed block. Returns exact USDC amounts as decimal strings and includes the block time and reserve flags. Available liquidity does not guarantee withdrawal.
+
+Parameters:
+- network: `ethereum` or `base`. Call once per network.
+
+Only the network is sent to [Bitpont](https://www.bitpont.com/earn/) on invocation. No API key or wallet required. A missing or older-than-five-minute snapshot returns a tool error.
+
 ## 📝 Prompts
 
 ### token-research

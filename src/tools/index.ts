@@ -3,6 +3,7 @@ import ResearchStorage from "../storage/researchStorage.js";
 import { registerResearchTools } from "./researchTools.js";
 import { registerCoinGeckoTools } from "./coinGeckoTool.js";
 import { registerDeFiLlamaTools } from "./defiLlamaTool.js";
+import { registerReserveTools } from "./reserveTool.js";
 
 export function registerAllTools(
   server: McpServer,
@@ -11,4 +12,5 @@ export function registerAllTools(
   registerResearchTools(server, storage);
   registerCoinGeckoTools(server, storage);
   registerDeFiLlamaTools(server, storage);
+  registerReserveTools(server, storage);
 }
