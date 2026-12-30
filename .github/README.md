@@ -231,6 +231,47 @@ Searches DeFiLlama's protocol index and returns candidate matches with their slu
 Parameters:
 - query: Search query: protocol name, ticker, or slug
 
+### hyperliquid-markets
+
+Lists or searches public Hyperliquid perpetual, HIP-3 and spot markets using the [@siebly/hyperliquid-api SDK](https://docs.siebly.com/hyperliquid/). Includes prices, trading volume, funding and open interest.
+
+Parameters:
+- marketType: perp (default) or spot
+- query: Optional market or token name filter
+- dex: Optional HIP-3 perpetual DEX name; omit for the default DEX
+- sort: volume (default), openInterest, funding or change
+- limit: Number of results (default 20, max 100)
+- network: mainnet (default) or testnet
+
+No API key required. Requests time out after 15s.
+
+### hyperliquid-market-detail
+
+Returns a Hyperliquid market's order book, spread, depth, recent trades and candles, plus funding history for perpetual markets.
+
+Parameters:
+- coin: Exact market identifier returned by hyperliquid-markets, such as BTC
+- marketType: perp (default) or spot
+- interval: Candle interval, from 1m to 1w (default 1h)
+- limit: Maximum candles, trades and funding entries to return (default 20, max 100)
+- fundingDays: Days of perpetual funding history (default 3, max 20)
+- network: mainnet (default) or testnet
+
+No API key required. Requests time out after 15s.
+
+### hyperliquid-account
+
+Returns public spot balances and perpetual positions for a Hyperliquid wallet, together with recent fills, deposits, withdrawals and transfers.
+
+Parameters:
+- address: Public wallet address. Never provide a private key.
+- dex: Optional HIP-3 perpetual DEX name
+- days: Days of ledger history (default 7, max 30)
+- limit: Maximum recent fills and ledger entries to return (default 20, max 100)
+- network: mainnet (default) or testnet
+
+No API key required. These tools are read-only. Requests time out after 15s.
+
 ## 📝 Prompts
 
 ### token-research

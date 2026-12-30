@@ -45,7 +45,7 @@ errors fail the build.
 bin/cli.js                  npx entrypoint — spawns dist/server.js over stdio
 src/server.ts               wires up McpServer: resources, the token-research prompt,
                             then calls registerAllTools()
-src/tools/index.ts          registerAllTools() -> research + coingecko + defillama
+src/tools/index.ts          registerAllTools() -> research + coingecko + defillama + hyperliquid
 src/tools/researchTools.ts  search, fetch-content, research-with-keywords,
                             create-research-plan, update-status, list-resources, ...
 src/tools/coinGeckoTool.ts  coingecko-data / coingecko-search / coingecko-tickers
@@ -53,6 +53,7 @@ src/tools/defiLlamaTool.ts  defillama-data / defillama-search
 src/utils/searchUtils.ts    performSearch / fetchContent / searchSource (DDG + fetch)
 src/utils/format.ts         fmtUsd number formatting; quoteInput/escapeText for
                             caller text echoed in tool output and logs
+src/tools/hyperliquidTool.ts hyperliquid-markets / hyperliquid-market-detail / hyperliquid-account
 src/storage/researchStorage.ts  in-memory + on-disk research state and resources,
                             and the ResearchData / ResearchResource types
 ```

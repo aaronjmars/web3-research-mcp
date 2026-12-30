@@ -31,6 +31,7 @@
   "bugs": "https://github.com/aaronjmars/web3-research-mcp/issues",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.0",
+    "@siebly/hyperliquid-api": "^1.2.0",
     "cheerio": "^1.0.0-rc.12",
     "duck-duck-scrape": "^2.2.1",
     "zod": "^4.6.7"
@@ -45,6 +46,7 @@
   "overrides": {
     "@hono/node-server": "^2.1.11",
     "hono": "^4.13.23",
-    "fast-uri": "^3.1.9"
+    "fast-uri": "^3.1.9",
+    "axios": "^1.22.0"
   }
 }
